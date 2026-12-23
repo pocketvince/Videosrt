@@ -51,3 +51,7 @@ Translate subtitles: https://subtitlestranslator.com/en/
 
 ## Extra info
 My television does not allow to change the color, font and size of the subtitles, script created to save my back 🥴
+
+## License
+
+MIT, see [LICENSE](LICENSE).
